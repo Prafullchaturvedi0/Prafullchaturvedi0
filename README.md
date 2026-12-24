@@ -2,7 +2,7 @@
 
 📝 Currently studying at VIT Bhopal University <br>
 🎓 Branch: Computer Science Engineering (Core) <br>
-📚 Year: 1st Year  
+📚 Year: 2nd Year  
 
 💡 I hope to learn as much as I can about my field especially about Arttifical Intelligence and Machine Learning, how to build impactful projects and improve my problem-solving skills.
 
